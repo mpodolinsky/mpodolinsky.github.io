@@ -3,8 +3,8 @@
   --global-bg-color:           #ffffff;
   --global-text-color:         #000000;
   --global-text-color-light:   #828282;
-  --global-theme-color:        #b509ac;
-  --global-hover-color:        #b509ac;
+  --global-theme-color:        #704C8B;
+  --global-hover-color:        #704C8B;
   --global-footer-bg-color:    #1c1c1d;
   --global-footer-text-color:  #d5d5d5;
   --global-footer-link-color:  #ffffff;
@@ -321,7 +321,7 @@ footer {
 
 footer p, footer span { color: var(--global-footer-text-color); }
 footer a { color: var(--global-footer-link-color); text-decoration: none; }
-footer a:hover { color: var(--global-theme-color); }
+footer a:hover { color: #9E7DAE; }
 
 /* ── Content pages (project / about / outreach) ── */
 .badge-row {
