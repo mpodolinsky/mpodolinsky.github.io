@@ -425,8 +425,10 @@ footer a:hover { color: var(--global-theme-color); }
 
 /* ── Responsive ── */
 @media (max-width: 575px) {
-  /* Stack the photo above the bio so the long email can't widen the page */
-  .profile { float: none; width: 100%; margin: 0 0 1.25rem; }
+  /* Stack the photo below the bio so the long email can't widen the page */
+  #about > article { display: flex; flex-direction: column; }
+  #about > article > .clearfix { order: -1; } /* bio first, then the photo */
+  .profile { float: none; width: 100%; margin: 0.5rem 0 0; }
   .profile img { display: block; width: 70%; margin: 0 auto; }
   .profile .more-info { text-align: center; overflow-wrap: anywhere; }
   .post-title { font-size: 1.75rem; }
