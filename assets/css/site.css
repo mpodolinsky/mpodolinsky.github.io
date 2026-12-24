@@ -30,6 +30,9 @@ hr { border-top: 1px solid var(--global-divider-color); }
 a { color: var(--global-theme-color); }
 a:hover { color: var(--global-theme-color); text-decoration: underline; }
 
+/* Keep jumped-to sections clear of the fixed navbar */
+#publications, #projects, #outreach { scroll-margin-top: 4rem; }
+
 /* ── Navbar ── */
 .navbar {
   box-shadow: none;
@@ -247,6 +250,7 @@ h2.al-section a:hover { color: var(--global-hover-color); }
   padding: 0.9rem 1.1rem;
   background: var(--global-card-bg-color);
   transition: box-shadow 0.2s;
+  margin-bottom: 0.75rem;
 }
 
 .publications .pub-entry:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
@@ -421,6 +425,11 @@ footer a:hover { color: var(--global-theme-color); }
 
 /* ── Responsive ── */
 @media (max-width: 575px) {
-  .profile { width: 45%; }
+  /* Stack the photo below the bio so the long email can't widen the page */
+  #about > article { display: flex; flex-direction: column; }
+  #about > article > .clearfix { order: -1; } /* bio first, then the photo */
+  .profile { float: none; width: 100%; margin: 0.5rem 0 0; }
+  .profile img { display: block; width: 70%; margin: 0 auto; }
+  .profile .more-info { text-align: center; overflow-wrap: anywhere; }
   .post-title { font-size: 1.75rem; }
 }
